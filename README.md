@@ -3,7 +3,7 @@
 <h3 align="center">Software Engineer</h3>
 
 <h3>:man_technologist: About Me:</h3>
-<p>I was born and raised in Russia. I graduated from ISPU with a degree in Software Engineer. I like to create applications mainly for Android OS. Also like to solve algorithmic and interesting task on Codewars and Root-me</p>
+<p>I`m software engineer with experience in Android development,</br> Native development, RestAPI.</br>Also I like to solve algorithmic and interesting task</p>
 
 <h3>:hammer_and_wrench: Languages and Tools :</h3>
       <ul>
@@ -13,14 +13,13 @@
                 &nbsp;<img src="https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" height="26" vspace="5"> 
                 <img src="https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" height="26">
                 <img src="https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" height="26">
-                <img src="https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white" alt="C#" height="26">
+                <img src="https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white" alt="C" height="26">
           </h4>
         </li>
         <li>
          <h4>
                💻 IDE:
                 &nbsp;<img src="https://img.shields.io/badge/android%20studio-346ac1?style=for-the-badge&logo=android%20studio&logoColor=white" alt="Android Studio" height="26">
-                <img src="https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code" height="26">
                 <img src="https://img.shields.io/badge/Visual%20Studio-5C2D91.svg?style=for-the-badge&logo=visual-studio&logoColor=white" alt="VS" height="26">
           </h4>
         </li>
@@ -28,7 +27,7 @@
           <h4>
                 🎛️ Operating System:
                  &nbsp;<img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android" height="26">
-                 <img src="https://img.shields.io/badge/Kali-268BEE?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Kali Linux" height="26">
+                 <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" height="26">
                  <img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows" height="26">
           </h4>
         </li>
@@ -45,12 +44,21 @@
                 🕓 Version Control:
                 &nbsp;<img src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white" alt="Git" height="26" vspace="150">
                 <img src="https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" height="26">
+                <img src="https://img.shields.io/badge/Gitea-34495E?style=for-the-badge&logo=gitea&logoColor=5D9425" alt="Gitea" height="26">
+            </h4>
+        </li>
+        <li>
+            <h4>
+                🤖 AI:
+                &nbsp;<img src="https://img.shields.io/badge/chatGPT-74aa9c?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT" height="26">
+                <img src="https://img.shields.io/badge/google%20gemini-8E75B2?style=for-the-badge&logo=google%20gemini&logoColor=white" alt="Gemini" height="26">
             </h4>
         </li>
         <li>
             <h4>
                 🎓 Education:
                  &nbsp;<img src="https://img.shields.io/badge/Codewars-B1361E?style=for-the-badge&logo=codewars&logoColor=grey" alt="Codewars" height="26">
+                 <img src="https://img.shields.io/badge/Sololearn-149EF2?style=for-the-badge&logo=sololearn&logoColor=white" alt="Sololearn" height="26">           
             </h4>
         </li>
         <li>
