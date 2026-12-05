@@ -1,108 +1,97 @@
-
 <h1 align="center">Hi<img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="29px">, I'm Dmitry</h1>
-<h3 align="center">Software Engineer</h3>
 
-<h3>:man_technologist: About Me:</h3>
-<p>I`m software engineer with experience in Android development,</br> Native development, RestAPI.</br>Also I like to solve algorithmic and interesting task</p>
+**Software Engineer | Android & Cross-platform Development**
 
-<h3>:hammer_and_wrench: Languages and Tools :</h3>
-      <ul>
-        <li>
-          <h4>
-                📋 Languages:
-                &nbsp;<img src="https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" height="26" vspace="5"> 
-                <img src="https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" height="26">
-                <img src="https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" height="26">
-                <img src="https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white" alt="C" height="26">
-          </h4>
-        </li>
-        <li>
-         <h4>
-               💻 IDE:
-                &nbsp;<img src="https://img.shields.io/badge/android%20studio-346ac1?style=for-the-badge&logo=android%20studio&logoColor=white" alt="Android Studio" height="26">
-                <img src="https://img.shields.io/badge/Visual%20Studio-5C2D91.svg?style=for-the-badge&logo=visual-studio&logoColor=white" alt="VS" height="26">
-          </h4>
-        </li>
-        <li>
-          <h4>
-                🎛️ Operating System:
-                 &nbsp;<img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android" height="26">
-                 <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" height="26">
-                 <img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows" height="26">
-          </h4>
-        </li>
-            <p><img align="right" style="height:250px;" src="https://github.com/user-attachments/assets/cc03e506-7929-4843-bf35-5b0b99b6d6fa" alt="" /></p>
-        <li>
-            <h4>  
-                💾 Databases:
-                &nbsp;<img src="https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34" alt="Firebase" height="26">
-                <img src="https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" height="26">
-            </h4>
-        </li>
-        <li>
-            <h4>   
-                🕓 Version Control:
-                &nbsp;<img src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white" alt="Git" height="26" vspace="150">
-                <img src="https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" height="26">
-                <img src="https://img.shields.io/badge/Gitea-34495E?style=for-the-badge&logo=gitea&logoColor=5D9425" alt="Gitea" height="26">
-            </h4>
-        </li>
-        <li>
-            <h4>
-                🤖 AI:
-                &nbsp;<img src="https://img.shields.io/badge/chatGPT-74aa9c?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT" height="26">
-                <img src="https://img.shields.io/badge/google%20gemini-8E75B2?style=for-the-badge&logo=google%20gemini&logoColor=white" alt="Gemini" height="26">
-            </h4>
-        </li>
-        <li>
-            <h4>
-                🎓 Education:
-                 &nbsp;<img src="https://img.shields.io/badge/Codewars-B1361E?style=for-the-badge&logo=codewars&logoColor=grey" alt="Codewars" height="26">
-                 <img src="https://img.shields.io/badge/Sololearn-149EF2?style=for-the-badge&logo=sololearn&logoColor=white" alt="Sololearn" height="26">           
-            </h4>
-        </li>
-        <li>
-            <h4>
-                🥅 Other:
-                &nbsp;<img src="https://img.shields.io/badge/Gradle-02303A.svg?style=for-the-badge&logo=Gradle&logoColor=white" alt="Gradle" height="26">
-                <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" height="26">
-            </h4>
-        </li>
-      </ul>
-      
-<h3>📫 Let`s Connect:</h3>
-    
-[![Telegram](https://img.shields.io/badge/Telegram-Message-blue?style=flat-square&logo=telegram)](https://t.me/Dmitry3755)
+Software Engineer focused on Android applications, cross-platform software, and native development. Experienced in building multi-module applications, integrating native libraries, and developing software for multiple operating systems.
 
-[![Gmail](https://img.shields.io/badge/Email-Send%20a%20Message-red?style=flat-square&logo=email)](mailto:dmitry3755@gmail.com)
+Interested in system programming, graphics, software architecture, AI technologies, and engineering challenges.
 
-<p>Thanks for reading it 😉</p>
-  
-<p align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Consolas&size=34&duration=3000&pause=500&color=6A9BED&width=150&lines=My+Stats" alt="Typing SVG" /></a>
-</p>
+## Professional Experience
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"> 
-<p align="center"> 
-  <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=Dmitry3755&&row=1&theme=discord" alt="Dmitry Korolev" /></a>
-</p>
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"> 
-    
-<table align="center">
-      <tr>
-        <td align="center" width="50%">GitHub Stats</td>
-        <td align="center" width="50%">Codewars</td>
-      </tr>
-     <tr>
-        <td align="center">
-          <img src="https://github-readme-stats.vercel.app/api?username=dmitry3755&amp;theme=tokyonight&amp;hide_border=false&amp;include_all_commits=false&amp;count_private=false" alt=""> 
-          <br><br>
-          <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dmitry3755&amp;theme=tokyonight&&layout=compact&amp;hide_border=false" alt="">  
-        </td>
-       <td align="center">
-         <img src="https://www.codewars.com/users/Cortes_404/badges/large" alt="">  
-       </td>
-     </tr>
- </table>
-   
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"> 
+**Software Engineer — Commercial Software Development**
+
+Developing commercial software solutions for enterprise environments, including industrial automation and document processing.
+
+### Android Development
+- Developing Android applications using Kotlin and Java.
+- Implementing application features and maintaining multi-module architectures.
+- Working with MVVM, Clean Architecture, and dependency injection.
+- Integrating native C/C++ components through JNI.
+- Developing functionality for document viewing, conversion, and file management.
+
+### Cross-platform & Native Development
+- Developing cross-platform applications using C++ and SDL2.
+- Supporting Windows, Android, and Linux platforms.
+- Ensuring compatibility with various Linux distributions, including Debian, Ubuntu, ALT Linux, RED OS, and Astra Linux.
+- Working with Android-specific SDL2 integration, including SDLActivity and Java components.
+- Using OpenCV for QR code detection and recognition in PDF document processing.
+- Integrating native libraries and platform-specific functionality.
+
+### Industrial Software & Automation
+- Developing software platforms for application developers working in industrial automation.
+- Building tools and infrastructure that allow application developers to create and deploy custom industrial monitoring solutions.
+- Working on software used by enterprises in the natural gas extraction industry.
+
+**Technologies:** Kotlin, Java, C++, C, JNI, Android SDK, SDL2, OpenCV, Gradle.
+
+## Selected Projects
+
+### Artificial Life Simulator
+An experimental C++ project exploring autonomous agents and artificial life.
+
+- C++20-based simulation architecture.
+- Agent behavior and decision-making systems.
+- Goal-oriented behavior and needs management.
+- World simulation and agent interaction.
+
+**Technologies:** C++20, CMake.
+
+### Genora
+An Android application for interacting with ComfyUI and running generative AI workflows remotely.
+
+- Communication with a local ComfyUI server.
+- Integration with image and video generation workflows.
+- Android client development.
+
+**Technologies:** Kotlin, Android SDK, REST API, ComfyUI.
+
+## AI & Developer Tools
+
+Actively exploring AI-assisted software development and generative AI technologies.
+
+### AI-assisted Development
+- Kimi Code — AI-assisted coding, code analysis, refactoring, and development workflows.
+- ChatGPT — technical research, architecture discussions, and problem-solving.
+
+### Generative AI
+- ComfyUI — node-based workflows for generative image and video creation.
+- Stable Diffusion and IP-Adapter — image generation and identity-preserving workflows.
+- Exploring image-to-video generation and AI model integration.
+
+## Technical Skills
+
+**Programming Languages**
+
+C++ · C · Kotlin · Java · C#
+
+**Android Development**
+
+Android SDK · JNI · MVVM · Clean Architecture · Dagger 2 · Gradle
+
+**Native & Cross-platform Development**
+
+SDL2 · OpenCV · CMake · Native Libraries · Graphics Programming
+
+**Data & APIs**
+
+SQLite · Firebase · REST APIs
+
+**Tools & Infrastructure**
+
+Git · GitHub · GitHub Actions · Visual Studio · Android Studio
+
+**Additional Technologies**
+
+Unity · C# · ComfyUI · Stable Diffusion
+
+---
