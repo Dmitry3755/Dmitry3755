@@ -6,6 +6,14 @@ Software Engineer focused on Android applications, cross-platform software, and 
 
 Interested in system programming, graphics, software architecture, AI technologies, and engineering challenges.
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Kotlin-161b22?style=for-the-badge&logo=kotlin&logoColor=7F52FF" alt="Kotlin">
+  <img src="https://img.shields.io/badge/Java-161b22?style=for-the-badge&logo=openjdk&logoColor=ED8B00" alt="Java">
+  <img src="https://img.shields.io/badge/C%2B%2B-161b22?style=for-the-badge&logo=cplusplus&logoColor=00599C" alt="C++">
+  <img src="https://img.shields.io/badge/Android-161b22?style=for-the-badge&logo=android&logoColor=3DDC84" alt="Android">
+  <img src="https://img.shields.io/badge/SDL2-161b22?style=for-the-badge&logo=sdl&logoColor=white" alt="SDL2">
+</p>
+
 ## Professional Experience
 
 **Software Engineer — Commercial Software Development**
@@ -22,7 +30,7 @@ Developing commercial software solutions for enterprise environments, including 
 ### Cross-platform & Native Development
 - Developing cross-platform applications using C++ and SDL2.
 - Supporting Windows, Android, and Linux platforms.
-- Ensuring compatibility with various Linux distributions, including Debian, Ubuntu, ALT Linux, RED OS, and Astra Linux.
+- Ensuring compatibility with various Linux distributions, including Debian, ALT Linux, RED OS, and Astra Linux.
 - Working with Android-specific SDL2 integration, including SDLActivity and Java components.
 - Using OpenCV for QR code detection and recognition in PDF document processing.
 - Integrating native libraries and platform-specific functionality.
@@ -31,6 +39,9 @@ Developing commercial software solutions for enterprise environments, including 
 - Developing software platforms for application developers working in industrial automation.
 - Building tools and infrastructure that allow application developers to create and deploy custom industrial monitoring solutions.
 - Working on software used by enterprises in the natural gas extraction industry.
+
+### Enterprise Applications & Data Visualization
+- Developing diagramming and data visualization components for a cross-platform CRM platform using C++ and SDL2.
 
 **Technologies:** Kotlin, Java, C++, C, JNI, Android SDK, SDL2, OpenCV, Gradle.
 
@@ -45,15 +56,6 @@ An experimental C++ project exploring autonomous agents and artificial life.
 - World simulation and agent interaction.
 
 **Technologies:** C++20, CMake.
-
-### Genora
-An Android application for interacting with ComfyUI and running generative AI workflows remotely.
-
-- Communication with a local ComfyUI server.
-- Integration with image and video generation workflows.
-- Android client development.
-
-**Technologies:** Kotlin, Android SDK, REST API, ComfyUI.
 
 ## AI & Developer Tools
 
