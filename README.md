@@ -45,18 +45,6 @@ Developing commercial software solutions for enterprise environments, including 
 
 **Technologies:** Kotlin, Java, C++, C, JNI, Android SDK, SDL2, OpenCV, Gradle.
 
-## Selected Projects
-
-### Artificial Life Simulator
-An experimental C++ project exploring autonomous agents and artificial life.
-
-- C++20-based simulation architecture.
-- Agent behavior and decision-making systems.
-- Goal-oriented behavior and needs management.
-- World simulation and agent interaction.
-
-**Technologies:** C++20, CMake.
-
 ## AI & Developer Tools
 
 Actively exploring AI-assisted software development and generative AI technologies.
