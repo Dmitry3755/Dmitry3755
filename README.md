@@ -62,7 +62,7 @@ Actively exploring AI-assisted software development and generative AI technologi
 
 **Programming Languages**
 
-C++ · C · Kotlin · Java · C#
+C++ · C · Kotlin · Java
 
 **Android Development**
 
