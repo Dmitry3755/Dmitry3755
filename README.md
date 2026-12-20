@@ -1,13 +1,5 @@
 <img src="https://github.com/Dmitry3755/banner/blob/master/banner.svg" alt="Dmitry Korolev — Software Engineer" width="100%">
 
-<h1 align="center">Hi<img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="29px">, I'm Dmitry</h1>
-
-**Software Engineer | Android & Cross-platform Development**
-
-Software Engineer focused on Android applications, cross-platform software, and native development. Experienced in building multi-module applications, integrating native libraries, and developing software for multiple operating systems.
-
-Interested in system programming, graphics, software architecture, AI technologies, and engineering challenges.
-
 <p align="center">
   <img src="https://img.shields.io/badge/Kotlin-161b22?style=for-the-badge&logo=kotlin&logoColor=7F52FF" alt="Kotlin">
   <img src="https://img.shields.io/badge/Java-161b22?style=for-the-badge&logo=openjdk&logoColor=ED8B00" alt="Java">
@@ -15,6 +7,12 @@ Interested in system programming, graphics, software architecture, AI technologi
   <img src="https://img.shields.io/badge/Android-161b22?style=for-the-badge&logo=android&logoColor=3DDC84" alt="Android">
   <img src="https://img.shields.io/badge/SDL2-161b22?style=for-the-badge&logo=sdl&logoColor=white" alt="SDL2">
 </p>
+
+**Software Engineer | Android & Cross-platform Development**
+
+Software Engineer focused on Android applications, cross-platform software, and native development. Experienced in building multi-module applications, integrating native libraries, and developing software for multiple operating systems.
+
+Interested in system programming, graphics, software architecture, AI technologies, and engineering challenges.
 
 ## Professional Experience
 
