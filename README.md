@@ -1,3 +1,5 @@
+<img src="assets/header.svg" alt="Dmitry Korolev — Software Engineer" width="100%">
+
 <h1 align="center">Hi<img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="29px">, I'm Dmitry</h1>
 
 **Software Engineer | Android & Cross-platform Development**
